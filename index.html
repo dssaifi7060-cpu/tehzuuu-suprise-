@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#f7b7d0">
+<title>For Tehzuuu 💗</title>
+<style>
+:root{--pink:#ff8fba;--deep:#5c2441;--cream:#fff6fa}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:Georgia,'Times New Roman',serif;color:#fff;background:#230d1b;overflow-x:hidden}
+button{font:inherit}
+.hero-bg{position:fixed;inset:0;z-index:-3;background:#321526}
+.hero-bg img{position:absolute;width:100%;height:100%;object-fit:cover;object-position:center 35%;opacity:0;animation:fade 30s infinite;filter:saturate(.85)}
+.hero-bg img:nth-child(2){animation-delay:5s}.hero-bg img:nth-child(3){animation-delay:10s}.hero-bg img:nth-child(4){animation-delay:15s}.hero-bg img:nth-child(5){animation-delay:20s}.hero-bg img:nth-child(6){animation-delay:25s}
+@keyframes fade{0%,3%{opacity:0}8%,20%{opacity:.55}25%,100%{opacity:0}}
+.shade{position:fixed;inset:0;z-index:-2;background:linear-gradient(180deg,rgba(38,9,26,.55),rgba(65,12,42,.76) 55%,rgba(27,8,20,.9))}
+section{min-height:92vh;padding:86px 18px;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center}
+.hero{min-height:100svh}
+.kicker{letter-spacing:3px;text-transform:uppercase;font:12px Arial,sans-serif;color:#ffe2ee}
+h1{font-size:clamp(42px,9vw,82px);line-height:1.06;margin:18px 0;color:#fff0f6;text-shadow:0 0 28px #ff6da8;animation:softglow 3s ease-in-out infinite alternate}
+@keyframes softglow{to{text-shadow:0 0 42px #ff8fba,0 0 70px #ff8fba}}
+h2{font-size:clamp(27px,6vw,42px);margin:0 0 18px;color:#ffe2ed}
+p{font-size:17px;line-height:1.85;margin:10px 0}
+.lead{max-width:620px}
+.btn{border:0;border-radius:999px;padding:14px 24px;margin:12px 6px;background:linear-gradient(135deg,#ff6fa8,#ffc0d8);color:#5a1838;font-weight:bold;box-shadow:0 8px 28px #ff78ae55;cursor:pointer;transition:.25s}
+.btn:hover{transform:translateY(-3px) scale(1.03)}
+.glass{width:min(92%,650px);padding:clamp(24px,5vw,42px);border:1px solid #ffffff55;border-radius:28px;background:#fff1f51c;backdrop-filter:blur(13px);box-shadow:0 18px 55px #16061166}
+.small{font:13px Arial,sans-serif;letter-spacing:1px;color:#ffe1ed}
+.photo-grid{width:min(100%,850px);display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:13px;margin-top:25px}
+.photo-grid figure{margin:0;overflow:hidden;border:2px solid #ffffffa8;border-radius:19px;background:#ffffff18;box-shadow:0 12px 30px #14071166;animation:rise .8s both}
+.photo-grid figure:nth-child(even){animation-delay:.15s}
+.photo-grid img{display:block;width:100%;height:clamp(190px,42vw,340px);object-fit:cover;transition:transform .5s}
+.photo-grid figure:hover img{transform:scale(1.06)}
+.photo-grid figcaption{padding:10px;font-size:13px;color:#ffe7f0}
+@keyframes rise{from{opacity:0;transform:translateY(24px)}to{opacity:1;transform:translateY(0)}}
+.letter{white-space:normal}
+.count{font:clamp(23px,6vw,38px) Arial,sans-serif;color:#fff0f6;margin:18px 0}
+.pinrow{display:flex;justify-content:center;gap:8px;flex-wrap:wrap;margin:20px 0}
+input{width:190px;max-width:70vw;border:1px solid #ffffff99;border-radius:999px;padding:13px 17px;text-align:center;font-size:18px;background:#fff;color:#5c2441;outline:none}
+.hidden{display:none!important}
+footer{text-align:center;padding:35px 15px 55px;color:#ffe2ed;font-size:14px}
+.heart{position:fixed;bottom:-35px;z-index:5;pointer-events:none;animation:floatUp linear forwards;text-shadow:0 0 12px #ff9bc2}
+@keyframes floatUp{to{transform:translateY(-110vh) rotate(35deg);opacity:0}}
+.music-control{position:fixed;right:13px;bottom:13px;z-index:8}
+.note{font:12px Arial,sans-serif;color:#ffe3ee;opacity:.85}
+@media(min-width:700px){.photo-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important;transition:none!important}}
+</style>
+</head>
+<body>
+<div class="hero-bg" aria-hidden="true">
+  <img src="photos/photo1.jpg" alt=""><img src="photos/photo2.jpg" alt="">
+  <img src="photos/photo3.jpg" alt=""><img src="photos/photo4.jpg" alt="">
+  <img src="photos/photo5.jpg" alt=""><img src="photos/photo6.jpg" alt="">
+</div>
+<div class="shade"></div>
+
+<section class="hero">
+  <div class="kicker">A little world made just for you</div>
+  <h1>Tehzuuu 💗</h1>
+  <p class="lead">Some people make ordinary days feel a little more beautiful.<br>This tiny corner of the internet is made to celebrate you. 🌸</p>
+  <button class="btn" onclick="document.querySelector('#letter').scrollIntoView({behavior:'smooth'})">Open your little surprise 💌</button>
+  <p class="small">17 December 2026 · A day to remember</p>
+  <div class="note">Scroll down for your surprises ↓</div>
+</section>
+
+<section id="letter">
+  <div class="glass">
+    <div class="small">A note from the heart</div>
+    <h2>For you, Tehzuuu 💌</h2>
+    <p class="letter">I made this little place with you in mind. I hope it brings a smile to your face and reminds you how appreciated you are. May your days be full of peace, laughter, kind people and beautiful memories.</p>
+    <p>May Allah protect you, guide you and fill your life with happiness and barakah. Ameen. 🤲🏻</p>
+    <p>Keep being your wonderful self. 🌷</p>
+    <button class="btn" onclick="showNote()">Tap for one more line ✨</button>
+    <p id="extraLine" class="hidden">You make this world feel a little brighter. 💗</p>
+  </div>
+</section>
+
+<section id="memories">
+  <div class="small">Little moments, lovely memories</div>
+  <h2>Your photo corner 📸</h2>
+  <p class="lead">A few favourite snapshots, gathered in one place.</p>
+  <div class="photo-grid">
+    <figure><img src="photos/photo1.jpg" alt="Tehzuuu photo 1"><figcaption>A sweet little moment 🌸</figcaption></figure>
+    <figure><img src="photos/photo2.jpg" alt="Tehzuuu photo 2"><figcaption>Simply lovely 💗</figcaption></figure>
+    <figure><img src="photos/photo3.jpg" alt="Tehzuuu photo 3"><figcaption>A memory to keep ✨</figcaption></figure>
+    <figure><img src="photos/photo4.jpg" alt="Tehzuuu photo 4"><figcaption>One for the collection 🦋</figcaption></figure>
+    <figure><img src="photos/photo5.jpg" alt="Tehzuuu photo 5"><figcaption>Little moments matter 🌷</figcaption></figure>
+    <figure><img src="photos/photo6.jpg" alt="Tehzuuu photo 6"><figcaption>With warm wishes 💕</figcaption></figure>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <div class="small">Counting down</div>
+    <h2>Until 17 December 🎀</h2>
+    <div id="countdown" class="count">Loading...</div>
+    <p>Hope the day brings you lots of happiness and beautiful memories.</p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <div class="small">A tiny secret</div>
+    <h2>Unlock a surprise 🔐</h2>
+    <p>Enter the secret number to reveal your message.</p>
+    <div class="pinrow">
+      <input id="pin" type="password" inputmode="numeric" maxlength="6" placeholder="Secret PIN" aria-label="Secret PIN">
+      <button class="btn" onclick="unlock()">Unlock 💗</button>
+    </div>
+    <p id="secret" class="hidden">You are appreciated more than this little website can say. Keep smiling, Tehzuuu! 🌸💗</p>
+    <p class="note">Hint: 143</p>
+  </div>
+</section>
+
+<section>
+  <div class="glass">
+    <div class="small">One last thing...</div>
+    <h2>Keep this little smile 🌙</h2>
+    <p>Wishing you a year filled with new dreams, peaceful moments, good health, laughter and countless reasons to smile.</p>
+    <button class="btn" onclick="document.getElementById('finalMessage').classList.toggle('hidden')">A final surprise 💌</button>
+    <p id="finalMessage" class="hidden">This page may end, but my good wishes for you don't. Happy birthday in advance, Tehzuuu! 💗🌸</p>
+  </div>
+</section>
+
+<footer>Made with care, just for Tehzuuu 💗<br><span class="note">A little digital keepsake · 17.12.2026</span></footer>
+
+<!-- Optional: add your own royalty-free instrumental as music.mp3 beside index.html -->
+<audio id="music" src="music.mp3" loop preload="none"></audio>
+<button class="btn music-control" onclick="toggleMusic()">♫ Music: Play / Pause</button>
+
+<script>
+function showNote(){document.getElementById('extraLine').classList.remove('hidden')}
+function unlock(){
+  const value=document.getElementById('pin').value;
+  const secret=document.getElementById('secret');
+  if(value==='143'){secret.classList.remove('hidden')}
+  else{alert('Not quite! Try the hint 💗')}
+}
+function toggleMusic(){
+  const music=document.getElementById('music');
+  if(music.paused){music.play().catch(()=>alert('Add a music.mp3 file beside index.html first.'))}
+  else{music.pause()}
+}
+function updateCountdown(){
+  const target=new Date('2026-12-17T00:00:00+05:30').getTime();
+  const distance=target-Date.now();
+  const el=document.getElementById('countdown');
+  if(distance<=0){el.textContent='It is 17 December! 💗';return}
+  const d=Math.floor(distance/86400000);
+  const h=Math.floor(distance%86400000/3600000);
+  const m=Math.floor(distance%3600000/60000);
+  const s=Math.floor(distance%60000/1000);
+  el.textContent=`${d}d ${h}h ${m}m ${s}s`;
+}
+updateCountdown();setInterval(updateCountdown,1000);
+const symbols=['💗','💕','🌸','✨','🦋'];
+function makeFloat(){
+  const el=document.createElement('span');el.className='heart';
+  el.textContent=symbols[Math.floor(Math.random()*symbols.length)];
+  el.style.left=Math.random()*100+'vw';
+  el.style.fontSize=(15+Math.random()*19)+'px';
+  el.style.animationDuration=(6+Math.random()*5)+'s';
+  document.body.appendChild(el);
+  setTimeout(()=>el.remove(),11000);
+}
+setInterval(makeFloat,650);
+</script>
+</body>
+</html>
